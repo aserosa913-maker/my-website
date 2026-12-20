@@ -1,38 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OrderAssist USA | Independent Order Information Guides</title>
-  <meta name="description" content="Independent educational guides to help consumers understand common online order, delivery, and tracking processes.">
-  <link rel="stylesheet" href="styles.css">
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent DoorDash help guide with general information about ordering, delivery updates, account settings, payments and finding official support.">
+<title>DoorDash Help Guide | Independent Information & How-to Resources</title>
+<style>
+:root{--ink:#202832;--muted:#66717c;--red:#b83d2d;--red-dark:#8e2e23;--cream:#faf7f3;--line:#e8e0da;--soft:#f7e9e4;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--red-dark)}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.notice{background:#fff0d8;color:#59451f;border-bottom:1px solid #ead7b4;text-align:center;padding:9px 16px;font-size:.83rem;font-weight:650}
+header{background:#fff;border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:850;font-size:1.16rem}.mark{width:39px;height:39px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:900}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{text-decoration:none;color:#46515c;font-size:.92rem;font-weight:650}
+.hero{padding:70px 0;background:linear-gradient(130deg,#fff 0%,#f8eee9 100%)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}.eyebrow{display:inline-block;background:#f4dfd8;color:#87372b;padding:6px 12px;border-radius:30px;text-transform:uppercase;letter-spacing:.08em;font-size:.73rem;font-weight:850}.hero h1{font-size:clamp(2.6rem,5.2vw,4.5rem);line-height:1.03;letter-spacing:-.06em;margin:19px 0}.hero p{font-size:1.08rem;color:var(--muted);max-width:610px}.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:12px 17px;border-radius:9px;font-weight:750;margin:8px 8px 0 0}.btn.alt{background:white;color:var(--red-dark);border:1px solid #dfbdb2}.hero-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 18px 45px #5b33200b}.hero-card h3{margin:0 0 10px}.quick{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.quick:last-child{border:0}.ico{width:39px;height:39px;flex:none;border-radius:11px;background:var(--soft);display:grid;place-items:center;font-size:19px}.quick strong{display:block}.quick span{font-size:.9rem;color:var(--muted)}
+section{padding:64px 0}.heading{max-width:720px;margin-bottom:28px}.heading h2{font-size:clamp(2rem,3.2vw,2.8rem);letter-spacing:-.045em;line-height:1.12;margin:0 0 10px}.heading p{margin:0;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:13px 0 7px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.94rem}.card a{display:inline-block;margin-top:13px;font-weight:750;text-decoration:none}.soft{background:#fff;border-block:1px solid var(--line)}.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.step{display:flex;gap:13px;margin:16px 0}.num{width:30px;height:30px;flex:none;border-radius:50%;background:var(--red);color:#fff;text-align:center;line-height:30px;font-weight:850}.callout{background:#f6eae5;border:1px solid #ead3ca;border-radius:16px;padding:24px}.callout p{color:#5e514c}.disclaimer{background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;color:#58636d;font-size:.93rem}
+footer{background:#252d35;color:#fff;padding:30px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.foot a{color:#fff;text-decoration:none}.foot p{color:#cbd0d5;font-size:.85rem;margin:5px 0}.footlinks{display:flex;gap:17px;flex-wrap:wrap}
+@media(max-width:780px){.hero-grid,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.nav{height:auto;min-height:70px;padding:12px 0;flex-wrap:wrap}.links{gap:12px}}@media(max-width:520px){.cards{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}.hero{padding:50px 0}.hero h1{font-size:2.65rem}}
+</style></head>
 <body>
-<header class="site-header">
-  <a class="brand" href="index.html">OrderAssist <span>USA</span></a>
-  <nav aria-label="Main navigation">
-    <a href="about.html">About</a><a href="guides.html">Guides</a><a href="contact.html">Contact</a>
-  </nav>
-</header>
+<div class="notice">Independent informational website. Not DoorDash, and not affiliated with or endorsed by DoorDash, Inc.</div>
+<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">DG</span>DoorDash Help Guide</a><nav class="links"><a href="#guides">Help guides</a><a href="#questions">Common questions</a><a href="#official">Official support</a><a href="about.html">About</a></nav></div></header>
 <main>
-  <section class="hero">
-    <p class="eyebrow">INDEPENDENT CONSUMER INFORMATION</p>
-    <h1>Clear information for everyday online orders.</h1>
-    <p>Explore straightforward educational guides about order confirmations, delivery updates, tracking information, and common next steps when shopping online.</p>
-    <a class="button" href="guides.html">Explore our guides</a>
-  </section>
-  <section class="content">
-    <h2>How we can help</h2>
-    <div class="cards">
-      <article><h3>Understand order updates</h3><p>Learn what common order and delivery status messages generally mean.</p></article>
-      <article><h3>Find the right next step</h3><p>Review general steps for checking an order through the retailer or delivery provider you used.</p></article>
-      <article><h3>Protect your information</h3><p>Learn how to avoid sharing passwords, payment details, or verification codes with strangers.</p></article>
-    </div>
-  </section>
-  <section class="notice">
-    <h2>Independent website notice</h2>
-    <p>OrderAssist USA is an independent informational website. We are not DoorDash and are not affiliated with, endorsed by, or authorized by DoorDash or any other retailer or delivery platform. We do not access third-party accounts, change orders, process refunds, or provide official platform customer support. For account-specific help, contact the company through its official website or app.</p>
-  </section>
+<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Independent DoorDash information</span><h1>DoorDash help guides, made easier to understand.</h1><p>Find general information about using DoorDash, reviewing an order, understanding delivery updates, managing account settings and locating official support resources.</p><a class="btn" href="#guides">Explore help guides</a><a class="btn alt" href="#official">Go to official support</a></div><aside class="hero-card"><h3>Browse common topics</h3><div class="quick"><div class="ico">🛍️</div><div><strong>Ordering and checkout</strong><span>Understand the general ordering process and review the final total.</span></div></div><div class="quick"><div class="ico">📍</div><div><strong>Delivery updates</strong><span>Learn where delivery progress and instructions are usually shown.</span></div></div><div class="quick"><div class="ico">🔐</div><div><strong>Account safety</strong><span>Protect your login details and use official support channels.</span></div></div></aside></div></section>
+<section id="guides"><div class="wrap"><div class="heading"><h2>DoorDash help and information guides</h2><p>Independent educational content for common questions. App features, fees, policies and availability may change and can vary by location.</p></div><div class="cards">
+<article class="card"><div class="ico">🛒</div><h3>Ordering help guide</h3><p>General steps for selecting a delivery address, browsing participating stores, choosing items and reviewing checkout details.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official consumer help ↗</a></article>
+<article class="card"><div class="ico">🚗</div><h3>Delivery and tracking guide</h3><p>Understand where order status, estimated arrival information and delivery instructions may appear in the app.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official delivery help ↗</a></article>
+<article class="card"><div class="ico">💳</div><h3>Payment and receipt guide</h3><p>Learn how to review a checkout total and locate receipts and payment details in your own account.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official payment help ↗</a></article>
+<article class="card"><div class="ico">👤</div><h3>Account settings guide</h3><p>General information about keeping account details and delivery addresses up to date and protecting sign-in information.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official account help ↗</a></article>
+<article class="card"><div class="ico">📦</div><h3>Missing or incorrect order items</h3><p>Keep your order details available and review the platform's current official process for reporting a problem.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official order issue help ↗</a></article>
+<article class="card"><div class="ico">🛡️</div><h3>Account security guide</h3><p>Use the official app or website, choose a strong password and never share one-time verification codes.</p><a href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Official safety resources ↗</a></article>
+</div></div></section>
+<section class="soft" id="questions"><div class="wrap two"><div><div class="heading"><h2>Before contacting support</h2><p>These simple steps can help you prepare when using the official DoorDash support channels.</p></div><div class="step"><span class="num">1</span><div><strong>Identify the order or issue</strong><br><span style="color:var(--muted)">Note the order date and what happened. Avoid sharing sensitive details publicly.</span></div></div><div class="step"><span class="num">2</span><div><strong>Review the order details</strong><br><span style="color:var(--muted)">Check the receipt, item list, delivery address and status shown in your account.</span></div></div><div class="step"><span class="num">3</span><div><strong>Use official support</strong><br><span style="color:var(--muted)">Sign in through the official app or website and follow the available help options.</span></div></div></div><aside class="callout" id="official"><h2>Need help with your actual DoorDash account or order?</h2><p>This independent guide cannot access accounts, look up orders, change deliveries, issue refunds, process payments or contact Dashers. For account-specific assistance, contact DoorDash directly through its official app or Help Center.</p><a class="btn" href="https://help.doordash.com/consumers/s/" target="_blank" rel="noopener">Visit official DoorDash Help Center ↗</a><p style="font-size:.83rem">Never share your password, payment details or verification codes with this website.</p></aside></div></section>
+<section><div class="wrap"><div class="heading"><h2>About this help guide</h2><p>DoorDash Help Guide is an independently operated informational website that publishes general educational material about using a third-party delivery platform.</p></div><div class="disclaimer"><strong>Important affiliation notice:</strong> DoorDash is a trademark of DoorDash, Inc. This website is not DoorDash, is not an official helpline or customer-service centre, and is not affiliated with, sponsored by or endorsed by DoorDash, Inc. We do not provide account access, order management, refunds, delivery services or live customer support. The name DoorDash is used only to identify the third-party service discussed in these educational guides.</div></div></section>
 </main>
-<footer><span>© 2026 OrderAssist USA</span><span><a href="privacy-policy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Contact</a></span></footer>
+<footer><div class="wrap foot"><div><strong>DoorDash Help Guide</strong><p>Independent educational information and how-to resources.</p></div><div class="footlinks"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© <span id="year"></span> DoorDash Help Guide</p></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body></html>
