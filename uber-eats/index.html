@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent guides for understanding Uber Eats orders, delivery, refunds, payments and account settings.">
+<title>Uber Eats Order Help | Independent Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Uber Eats Order Help home"><span class="brand-mark">U</span><span>Uber Eats <b>Order Help</b></span></a>
+  <nav class="nav"><a href="#guides">Browse guides</a><a href="#how">How it works</a><a href="#faq">FAQs</a></nav>
+  <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+</header>
+<main>
+<section class="hero">
+  <div class="decor decor-card">🥡<span>🍜</span></div><div class="decor decor-bowl">🥗</div>
+  <div class="decor decor-cookie">🥠</div><div class="decor decor-hand">🥢</div>
+  <div class="hero-inner">
+    <div class="eyebrow"><span></span> INDEPENDENT ORDER & DELIVERY GUIDE</div>
+    <h1>Find the help<br>you're looking for.</h1>
+    <p class="hero-copy">Clear, easy-to-follow guides for common Uber Eats order, delivery, payment and account questions.</p>
+    <a class="assistance-cta" href="tel:+19203457857" aria-label="Call independent customer assistance at +1 920 345 7857">
+      <span class="assistance-label">Independent customer assistance</span>
+      <strong>+1 (920) 345-7857 <span>Call now →</span></strong>
+    </a>
+    <form class="search" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="What do you need help with?" aria-label="Search help topics"><button type="submit" aria-label="Search">→</button></form>
+    <div class="popular"><span>Popular:</span><button data-search="track">Track an order</button><button data-search="refund">Refund</button><button data-search="missing">Missing items</button></div>
+  </div>
+  <div class="hero-note">Good food. Clear next steps.</div>
+</section>
+
+<section class="trust-strip"><div><strong>Easy to navigate</strong><span>Simple topic-based guides</span></div><div><strong>Step-by-step</strong><span>Practical instructions</span></div><div><strong>Official resources</strong><span>Links when account help is needed</span></div></section>
+
+<section class="section" id="guides">
+  <div class="section-heading"><div><div class="eyebrow dark">HELP CENTER</div><h2>What can we help you with?</h2><p>Choose a topic to see a simple guide and useful next steps.</p></div><span class="result-count" id="resultCount">8 guides</span></div>
+  <div class="category-row" id="filters"><button class="filter active" data-filter="all">All topics</button><button class="filter" data-filter="orders">Orders</button><button class="filter" data-filter="delivery">Delivery</button><button class="filter" data-filter="payments">Payments & refunds</button><button class="filter" data-filter="account">Account</button></div>
+  <div class="guide-grid" id="guideGrid">
+    <article class="guide-card" data-category="orders" data-terms="track tracking order status confirmation receipt"><div class="card-icon mint">📦</div><span class="tag">ORDERS</span><h3>Track an order</h3><p>Understand where to find order progress and delivery updates.</p><button class="read-guide" data-guide="track">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="delivery" data-terms="late delayed delivery courier driver"><div class="card-icon peach">🛵</div><span class="tag">DELIVERY</span><h3>Late or delayed delivery</h3><p>Review order status and what to check when delivery is delayed.</p><button class="read-guide" data-guide="late">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="orders" data-terms="missing incorrect item food order"><div class="card-icon yellow">🧾</div><span class="tag">ORDERS</span><h3>Missing or incorrect items</h3><p>Learn how to document an issue and find the right help option.</p><button class="read-guide" data-guide="missing">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="payments" data-terms="refund refund status money credit"><div class="card-icon lavender">↩️</div><span class="tag">PAYMENTS & REFUNDS</span><h3>Refunds and refund status</h3><p>Understand where refund updates may appear and what to review.</p><button class="read-guide" data-guide="refund">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="orders" data-terms="cancel cancellation cancel order"><div class="card-icon pink">✕</div><span class="tag">ORDERS</span><h3>Cancel an order</h3><p>Find the order controls and review cancellation information.</p><button class="read-guide" data-guide="cancel">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="payments" data-terms="payment billing card charge receipt"><div class="card-icon blue">💳</div><span class="tag">PAYMENTS & REFUNDS</span><h3>Payment and charges</h3><p>Review payment methods, receipts and unfamiliar charges safely.</p><button class="read-guide" data-guide="payment">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="account" data-terms="login sign in password account access"><div class="card-icon mint">👤</div><span class="tag">ACCOUNT</span><h3>Login and account access</h3><p>Check common sign-in steps and account security basics.</p><button class="read-guide" data-guide="account">View guide <span>↗</span></button></article>
+    <article class="guide-card" data-category="account" data-terms="app technical troubleshooting not working"><div class="card-icon peach">⚙️</div><span class="tag">ACCOUNT</span><h3>App troubleshooting</h3><p>Try basic app and device checks when something isn't working.</p><button class="read-guide" data-guide="app">View guide <span>↗</span></button></article>
+  </div>
+  <div class="empty" id="emptyState" hidden>No matching guides. Try another search term.</div>
+</section>
+
+<section class="steps-section" id="how"><div class="steps-art">🍱<span>🥢</span></div><div class="steps-content"><div class="eyebrow dark">A SIMPLE WAY FORWARD</div><h2>Find your topic.<br>Follow the steps.</h2><div class="step"><b>01</b><div><strong>Choose what happened</strong><p>Select the topic that best matches your question.</p></div></div><div class="step"><b>02</b><div><strong>Read the guide</strong><p>Follow the general steps and check the information you have.</p></div></div><div class="step"><b>03</b><div><strong>Continue with official help</strong><p>For order-specific actions, use Uber Eats in-app help or its official website.</p></div></div></div></section>
+
+<section class="official-panel"><div><div class="eyebrow">NEED ACCOUNT-SPECIFIC HELP?</div><h2>Go straight to the official help channel.</h2><p>This guide cannot view your order, access your account, issue refunds or change a delivery. Sign in through Uber Eats to get help with your specific order.</p><a class="white-btn" href="https://help.uber.com/ubereats" target="_blank" rel="noopener">Visit official Uber Eats Help ↗</a></div><div class="panel-icon">💬</div></section>
+
+<section class="section faq" id="faq"><div class="eyebrow dark">QUICK ANSWERS</div><h2>Frequently asked questions</h2>
+<details><summary>Is this the official Uber Eats website?</summary><p>No. Uber Eats Order Help is an independent informational guide and is not affiliated with, endorsed by, or operated by Uber Technologies Inc.</p></details>
+<details><summary>Can this website track my order?</summary><p>No. To view live order status, open the Uber Eats app or sign in through the official Uber Eats website.</p></details>
+<details><summary>Can you issue a refund or change my order?</summary><p>No. Only the official Uber Eats service can review your account and order and determine available options.</p></details>
+<details><summary>Should I share my password or payment details?</summary><p>No. Never share your password, one-time verification code, full card number or banking credentials with this guide or anyone claiming to help.</p></details>
+</section>
+
+
+</main>
+<footer><div class="footer-top"><a class="brand footer-brand" href="#"><span class="brand-mark">U</span><span>Uber Eats <b>Order Help</b></span></a><p>Independent informational guides for common order and delivery questions.</p></div><div class="footer-links"><a href="#guides">Browse guides</a><a href="#faq">FAQs</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="doordash/index.html">DoorDash Help</a><a href="https://help.uber.com/ubereats" target="_blank" rel="noopener">Official Uber Eats Help ↗</a></div><small>© 2026 Uber Eats Order Help. Independent resource. Uber Eats is a trademark of its respective owner.</small></footer>
+
+<div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal" aria-label="Close">×</button><span class="tag">HELP GUIDE</span><h2 id="modalTitle"></h2><p id="modalIntro"></p><ol id="modalSteps"></ol><div class="modal-callout assistance-modal"><span class="tag">INDEPENDENT CUSTOMER ASSISTANCE</span><strong>Need more help?</strong><a class="modal-phone" href="tel:+19203457857">+1 (920) 345-7857</a><a class="modal-call-link" href="tel:+19203457857">Call now →</a></div></section></div>
+<script src="script.js"></script>
+</body></html>
