@@ -1,66 +1,53 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Independent information and step-by-step guides for event ticket orders, ticket access, transfers, payments and event changes.">
-<title>Event Ticket Guide | Independent Ticket Information</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#171313;--muted:#6f6664;--red:#f15b43;--red2:#c9362c;--wine:#210907;--cream:#fffaf8;--line:#eee5e2;--card:#fff;--green:#159b67}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:#fff}a{color:inherit}.topline{background:#160706;color:#f7d9d3;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.3px}.mark{width:39px;height:39px;border-radius:11px;background:var(--red);color:white;display:grid;place-items:center;font-size:20px;font-weight:800}.brand small{display:block;color:#887c78;font-size:9px;letter-spacing:1.5px;margin-top:2px}.navlinks{display:flex;gap:28px;font-size:13px;font-weight:700}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--red2)}.hero{background:radial-gradient(ellipse at 75% 42%,#45110d 0%,#260907 38%,#160706 78%);color:white;overflow:hidden}.hero-inner{max-width:1180px;margin:auto;padding:88px 24px 82px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:34px;min-height:500px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ff9a86;font-weight:800}.hero h1{font-size:clamp(42px,5.4vw,68px);line-height:1.02;letter-spacing:-3px;margin:20px 0 18px}.hero h1 span{color:#ff735c}.hero p{font-size:17px;line-height:1.7;color:#e3d3d0;max-width:570px;margin:0 0 27px}.assistance{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#1d1514;padding:16px 19px;border-radius:9px;border-left:5px solid var(--red);box-shadow:0 14px 38px #0004}.assistance strong{display:block;font-size:11px;letter-spacing:1px;color:#766764}.assistance b{display:block;font-size:23px;margin-top:3px}.hero-note{font-size:11px;color:#d7beba;margin-top:16px}.hero-art{min-height:300px;display:grid;place-items:center;position:relative}.ticket-stack{width:min(100%,440px);height:290px;position:relative}.ticket{position:absolute;width:72%;height:160px;border-radius:18px;background:linear-gradient(135deg,#fff 0%,#f6e9e5 100%);color:#251413;padding:25px;box-shadow:0 25px 55px #0007;border:1px solid #fff8}.ticket.one{top:35px;left:4%;transform:rotate(-9deg)}.ticket.two{top:85px;right:0;transform:rotate(8deg);background:linear-gradient(135deg,#ff765d,#d83d32);color:white}.ticket small{font-size:10px;letter-spacing:1.5px;font-weight:800}.ticket strong{display:block;font-size:24px;margin-top:13px}.ticket .dots{border-top:2px dashed #d8c5c0;margin-top:18px}.ticket.two .dots{border-color:#ffffff99}.ticket .stub{font-size:10px;margin-top:8px;letter-spacing:1px}.spark{position:absolute;color:#ff8a74;font-size:38px}.spark.s1{top:3px;right:14%}.spark.s2{bottom:5px;left:4%;font-size:25px}.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px;color:#e8ceca;font-size:11px}.trust span:before{content:"✓";color:#ff806b;font-weight:800;margin-right:7px}.section{max-width:1180px;margin:auto;padding:76px 24px}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:28px}.kicker{font-size:10px;letter-spacing:2px;color:var(--red2);font-weight:800}.section h2{font-size:clamp(29px,3vw,40px);letter-spacing:-1.5px;margin:10px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.7;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.guide{border:1px solid var(--line);border-radius:15px;padding:23px;background:#fff;box-shadow:0 5px 18px #2b0b0808;transition:.2s}.guide:hover{transform:translateY(-3px);box-shadow:0 14px 30px #2b0b0812;border-color:#f2c4ba}.guide-icon{width:43px;height:43px;border-radius:12px;background:#fff0ed;color:var(--red2);display:grid;place-items:center;font-size:20px}.guide h3{font-size:17px;margin:17px 0 8px}.guide p{font-size:12px;line-height:1.65;color:var(--muted);min-height:40px}.guide a{display:inline-block;margin-top:8px;color:var(--red2);font-size:12px;font-weight:800;text-decoration:none}.guide a:hover{text-decoration:underline}.banner{background:#fff4f1;border:1px solid #f6d8d1;border-radius:17px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{font-size:25px;margin:0 0 8px}.banner p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}.banner a{background:var(--red2);color:white;text-decoration:none;padding:13px 19px;border-radius:8px;font-weight:800;font-size:12px;white-space:nowrap}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.how article{padding:22px;border-top:3px solid var(--red);background:#fffaf8;border-radius:0 0 12px 12px}.how b{font-size:13px}.how p{font-size:12px;color:var(--muted);line-height:1.7}.disclaimer{font-size:11px;color:#766b68;line-height:1.7;background:#faf7f6;border:1px solid var(--line);padding:17px;border-radius:10px;margin-top:25px}.footer{background:#140f0f;color:#eee;padding:42px 24px 22px}.footer-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}.footer p,.footer a{color:#bdb1ae;font-size:12px;line-height:1.8}.footer a{text-decoration:none}.footer a:hover{color:white}.footer h4{margin:0 0 12px;font-size:13px}.footline{max-width:1180px;margin:28px auto 0;border-top:1px solid #ffffff20;padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:#a99d99;font-size:11px}.mobile-menu{display:none}
-@media(max-width:760px){.nav{height:66px}.navlinks{display:none}.hero-inner{grid-template-columns:1fr;padding-top:60px;padding-bottom:55px}.hero-art{min-height:235px}.ticket-stack{transform:scale(.82)}.hero h1{letter-spacing:-2px}.section{padding:55px 20px}.section-head{display:block}.section-head p{margin-top:15px}.grid{grid-template-columns:1fr 1fr}.banner{display:block}.banner a{display:inline-block;margin-top:18px}.how{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}.footer-inner>div:first-child{grid-column:1/-1}.footline{display:block}.footline span{display:block;margin-top:8px}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{font-size:43px}.assistance b{font-size:20px}.footer-inner{grid-template-columns:1fr}.footer-inner>div:first-child{grid-column:auto}}
-</style>
-</head>
-<body>
-<div class="topline">Independent event ticket information · Guides &amp; resources</div>
-<header class="nav">
-<a class="brand" href="index.html"><span class="mark">E</span><span>EVENT TICKET GUIDE<small>INDEPENDENT INFORMATION</small></span></a>
-<nav class="navlinks"><a href="#guides">Ticket guides</a><a href="#how">How it works</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a></nav>
-</header>
-<main>
-<section class="hero">
-<div class="hero-inner">
-<div>
-<div class="eyebrow">Plan your next live event</div>
-<h1>Need help with<br><span>SeatGeek tickets?</span></h1>
-<p>Explore independent SeatGeek-related information and practical guides for ticket access, transfers, payments, refunds and event changes.</p>
-<div class="assistance"><div><strong>INDEPENDENT INFORMATION ASSISTANCE</strong><b>+1 (920) 345-7857</b></div></div>
-<div class="hero-note">Independent SeatGeek information resource.</div>
-<div class="trust"><span>Clear ticket information</span><span>Step-by-step guides</span><span>Independent resource</span></div>
-</div>
-<div class="hero-art" aria-label="Illustration of event tickets">
-<div class="ticket-stack"><span class="spark s1">✦</span><span class="spark s2">✧</span>
-<div class="ticket one"><small>LIVE EVENT · ADMISSION</small><strong>YOUR NEXT<br>GREAT NIGHT</strong><div class="dots"></div><div class="stub">TICKET INFORMATION GUIDE</div></div>
-<div class="ticket two"><small>EVENT TICKET GUIDE</small><strong>BE THERE.<br>ENJOY MORE.</strong><div class="dots"></div><div class="stub">INDEPENDENT RESOURCE</div></div>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="guides">
-<div class="section-head"><div><div class="kicker">TICKET INFORMATION</div><h2>What do you need help understanding?</h2></div><p>Choose a topic to read a practical guide. For order-specific issues, use the marketplace or event organizer's official support channels.</p></div>
-<div class="grid">
-<article class="guide"><div class="guide-icon">▣</div><h3>Tickets not received</h3><p>Understand order confirmations, delivery windows and ticket transfers.</p><a href="guide.html?topic=missing">View guide →</a></article>
-<article class="guide"><div class="guide-icon">▤</div><h3>Tickets not showing</h3><p>Check account access, app sign-in and mobile ticket display steps.</p><a href="guide.html?topic=display">View guide →</a></article>
-<article class="guide"><div class="guide-icon">⇄</div><h3>Ticket transfers</h3><p>Learn about transfer invitations, recipient details and acceptance.</p><a href="guide.html?topic=transfer">View guide →</a></article>
-<article class="guide"><div class="guide-icon">$</div><h3>Payments &amp; charges</h3><p>Review receipts, pending transactions and billing questions.</p><a href="guide.html?topic=payment">View guide →</a></article>
-<article class="guide"><div class="guide-icon">↺</div><h3>Refunds &amp; cancellations</h3><p>Understand event cancellation notices and marketplace refund policies.</p><a href="guide.html?topic=refund">View guide →</a></article>
-<article class="guide"><div class="guide-icon">⌖</div><h3>Wrong seats or details</h3><p>Know what to compare on your order confirmation and event listing.</p><a href="guide.html?topic=seats">View guide →</a></article>
-<article class="guide"><div class="guide-icon">◷</div><h3>Event date or time changed</h3><p>Find out what to check when an event is postponed or rescheduled.</p><a href="guide.html?topic=date">View guide →</a></article>
-<article class="guide"><div class="guide-icon">▱</div><h3>Ticket won't scan</h3><p>Review screen brightness, ticket validity and venue entry instructions.</p><a href="guide.html?topic=scan">View guide →</a></article>
-<article class="guide"><div class="guide-icon">?</div><h3>Order status &amp; account</h3><p>Find order details, account settings and safe recovery steps.</p><a href="guide.html?topic=account">View guide →</a></article>
-</div>
-</section>
-<section class="section" id="how">
-<div class="banner"><div><div class="kicker">INDEPENDENT GUIDANCE</div><h2>Start with the right information.</h2><p>Read a topic guide, gather your order details and contact the ticket provider directly for account-specific assistance.</p></div><a href="#guides">Browse ticket guides</a></div>
-<div style="height:48px"></div>
-<div class="section-head"><div><div class="kicker">HOW IT WORKS</div><h2>Simple steps to get oriented</h2></div></div>
-<div class="how"><article><b>01 · Choose your topic</b><p>Select the guide that best matches your ticket or order question.</p></article><article><b>02 · Review your details</b><p>Keep your confirmation email, order number and event information available. Never share passwords or one-time codes.</p></article><article><b>03 · Contact the provider</b><p>Use the official marketplace or venue support route for changes, refunds, transfers or account-specific help.</p></article></div>
-<div class="disclaimer"><strong>Important:</strong> Event Ticket Guide provides independent information about common SeatGeek-related ticket questions. It is not affiliated with, endorsed by, or an official representative of SeatGeek, Ticketmaster, StubHub, or any event organizer. We cannot access marketplace accounts, view orders, issue tickets, process payments, change reservations or approve refunds. The phone number above is for independent information assistance only.</div>
-</section>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Streaming Help Guide | Hulu Information</title><link rel="stylesheet" href="style.css"><meta name="description" content="Independent guides for Hulu app installation, device setup, streaming and account access."></head><body>
+<header><a class="logo" href="index.html"><b>H</b> STREAMING HELP GUIDE</a><nav><a href="index.html">Home</a><a href="guide.html">Guides</a><a href="contact.html">Contact</a></nav><a class="cta" href="tel:+19203457857">Call assistance</a></header>
+
+<main><section class="hero"><div><small>STREAMING HELP & HOW-TO GUIDES</small><h1>Having trouble<br>with <em>Hulu</em>?</h1><p>Get independent guidance with setting up the Hulu app on supported TVs, streaming devices, phones and tablets, plus help understanding common playback and sign-in issues.</p><div class="phone-help"><small>INDEPENDENT INFORMATION ASSISTANCE</small><a href="tel:+19203457857">+1 (920) 345-7857</a></div></div><div class="art">
+<svg class="cinema-vector" viewBox="0 0 760 500" role="img" aria-label="Animated cinematic streaming television illustration" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="tvFrame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#234d35"/><stop offset=".5" stop-color="#0d2116"/><stop offset="1" stop-color="#07110b"/></linearGradient>
+ <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1ce783" stop-opacity=".22"/><stop offset="1" stop-color="#1ce783" stop-opacity="0"/></linearGradient>
+ <linearGradient id="tileA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ad70"/><stop offset=".5" stop-color="#6b4d35"/><stop offset="1" stop-color="#17251b"/></linearGradient>
+ <linearGradient id="tileB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#82d9b7"/><stop offset=".55" stop-color="#236c4e"/><stop offset="1" stop-color="#0b1a12"/></linearGradient>
+ <linearGradient id="tileC" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b08d78"/><stop offset=".55" stop-color="#654b3e"/><stop offset="1" stop-color="#152219"/></linearGradient>
+ <radialGradient id="floorGlow"><stop stop-color="#1ce783" stop-opacity=".35"/><stop offset="1" stop-color="#1ce783" stop-opacity="0"/></radialGradient>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<ellipse cx="380" cy="445" rx="315" ry="38" fill="url(#floorGlow)"/>
+<ellipse cx="380" cy="440" rx="235" ry="10" fill="#1ce783" opacity=".22" filter="url(#softGlow)"/>
+<g class="vector-tv">
+ <rect x="75" y="55" width="610" height="345" rx="22" fill="#020805" stroke="#315d40" stroke-width="3"/>
+ <rect x="86" y="66" width="588" height="323" rx="14" fill="url(#tvFrame)"/>
+ <rect x="87" y="67" width="586" height="321" rx="13" fill="url(#screenGlow)"/>
+ <path d="M87 330 Q300 285 673 330 L673 389 L87 389Z" fill="#06100a" opacity=".7"/>
+ <text x="190" y="226" fill="#1ce783" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-5">stream</text>
+ <text x="193" y="251" fill="#b6d9c1" font-family="Arial,sans-serif" font-size="12" letter-spacing="5">YOUR NEXT GREAT WATCH</text>
+ <g class="vector-tile tile-left"><rect x="420" y="105" width="92" height="142" rx="10" fill="url(#tileA)" stroke="#d5c09c" stroke-opacity=".55"/><path d="M433 213L500 126" stroke="#fff" stroke-opacity=".12" stroke-width="10"/></g>
+ <g class="vector-tile tile-mid"><rect x="525" y="88" width="92" height="142" rx="10" fill="url(#tileB)" stroke="#b4f2d4" stroke-opacity=".55"/><path d="M538 205L604 110" stroke="#fff" stroke-opacity=".14" stroke-width="10"/></g>
+ <g class="vector-tile tile-right"><rect x="578" y="245" width="75" height="105" rx="9" fill="url(#tileC)" stroke="#d8b8a3" stroke-opacity=".5"/></g>
+ <path class="vector-sweep" d="M130 360 C280 420 440 285 660 320" fill="none" stroke="#1ce783" stroke-width="7" stroke-linecap="round"/>
+ <path d="M130 360 C280 420 440 285 660 320" fill="none" stroke="#1ce783" stroke-width="22" stroke-linecap="round" opacity=".28" filter="url(#softGlow)"/>
+ <circle class="vector-play-halo" cx="380" cy="292" r="42" fill="#1ce783" opacity=".12"/>
+ <circle cx="380" cy="292" r="31" fill="#1ce783"/>
+ <path d="M372 276L395 292L372 308Z" fill="#06110a"/>
+</g>
+<path d="M340 402L320 435M420 402L440 435" stroke="#315d40" stroke-width="8" stroke-linecap="round"/>
+<path d="M270 438H490" stroke="#1ce783" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+<g class="vector-remote" transform="translate(85 285) rotate(18)">
+ <rect x="0" y="0" width="55" height="155" rx="19" fill="#07110b" stroke="#3c7950" stroke-width="3"/>
+ <circle cx="27.5" cy="33" r="12" fill="#173d27" stroke="#1ce783" stroke-width="2"/>
+ <circle cx="27.5" cy="33" r="4" fill="#1ce783"/>
+ <circle cx="18" cy="66" r="4" fill="#789b83"/><circle cx="37" cy="66" r="4" fill="#789b83"/>
+ <rect x="15" y="87" width="25" height="5" rx="2.5" fill="#789b83"/>
+ <rect x="15" y="101" width="25" height="5" rx="2.5" fill="#789b83"/>
+</g>
+<g class="vector-popcorn" transform="translate(605 392)"><path d="M0 20L100 20L88 75H12Z" fill="#d6c39c"/><path d="M0 20L100 20" stroke="#fff0cf" stroke-width="5"/><g fill="#fff1d3"><circle cx="15" cy="15" r="12"/><circle cx="34" cy="7" r="13"/><circle cx="52" cy="13" r="12"/><circle cx="72" cy="6" r="13"/><circle cx="88" cy="16" r="12"/></g></g>
+</svg></div></section>
+<section class="quick"><div><b>▣ &nbsp; Streaming issues</b><small>Buffering, playback and errors</small></div><div><b>↻ &nbsp; Subscriptions</b><small>Plans, trials and cancellation</small></div><div><b>⚙ &nbsp; Setup assistance</b><small>App installation and device setup</small></div><div><b>⌂ &nbsp; Devices</b><small>TVs, phones and streaming players</small></div></section>
+<section class="section"><small>FIND THE RIGHT INFORMATION</small><h2>What do you need help with?</h2><div class="grid"><a href="guide.html#account"><b>01 · Account & sign-in</b><small>Password, email and access questions</small></a><a href="guide.html#setup"><b>02 · App & device setup</b><small>Install, activate and sign in on devices</small></a><a href="guide.html#cancel"><b>03 · Plans & cancellation</b><small>Plan changes, trials and cancellation</small></a><a href="guide.html#playback"><b>04 · Streaming & playback</b><small>Buffering, errors and video quality</small></a><a href="guide.html#devices"><b>05 · TV & device setup</b><small>Smart TVs, Roku and mobile devices</small></a><a href="guide.html#live"><b>06 · Hulu + Live TV</b><small>Live channels, location and DVR basics</small></a></div></section>
 </main>
-<footer class="footer"><div class="footer-inner"><div><a class="brand" href="index.html" style="color:white"><span class="mark">E</span><span>EVENT TICKET GUIDE<small style="color:#bdb1ae">INDEPENDENT INFORMATION</small></span></a><p>Independent information for common SeatGeek-related ticket questions, order access, transfers, payments and event changes.</p></div><div><h4>Quick links</h4><p><a href="index.html">Home</a><br><a href="#guides">Ticket guides</a><br><a href="#how">How it works</a><br><a href="contact.html">Contact</a></p></div><div><h4>Information</h4><p><a href="privacy-policy.html">Privacy policy</a><br><a href="contact.html">Independent assistance</a></p><p>Independent information resource.</p></div></div><div class="footline"><span>© 2026 Event Ticket Guide. All rights reserved.</span><span>Not affiliated with any ticket marketplace or event organizer.</span></div></footer>
-</body></html>
+<section class="independent-footer" aria-label="Independent website disclosure">
+  <h2>Independent Information Resource</h2>
+  <p>This is an independent help and information website. <strong>We are not affiliated with, endorsed by, or operated by Hulu or Disney.</strong> We are not Hulu customer service.</p>
+  <p class="independent-footer-sub">Hulu and Disney names are used only to identify the services discussed in these informational guides.</p>
+</section><footer><a class="logo" href="index.html"><b>H</b> STREAMING HELP GUIDE</a><p>Independent informational guides for common streaming questions.</p><a href="guide.html">Guides</a> · <a href="contact.html">Contact</a> · <a href="privacy-policy.html">Privacy policy</a> · <a href="https://www.hulu.com/">Hulu official website ↗</a><hr></footer></body></html>
