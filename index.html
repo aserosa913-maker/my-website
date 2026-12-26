@@ -3,168 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Order Guide Desk | Order Guidance</title>
-<meta name="description" content="Independent guides explaining common DoorDash order details, delivery updates and app information.">
+<meta name="description" content="Independent information and step-by-step guides for event ticket orders, ticket access, transfers, payments and event changes.">
+<title>Event Ticket Guide | Independent Ticket Information</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--red:#f51f31;--ink:#111923;--muted:#566170;--line:#e8ebf0;--soft:#fff7f7}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:#fff}
-a{color:inherit}.wrap{width:min(1440px,calc(100% - 64px));margin:auto}
-header{height:82px;background:#fff;border-bottom:1px solid #edf0f4;display:flex;align-items:center;position:relative;z-index:3}
-.navrow{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:15px;line-height:1.15}.mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:white;font-size:22px;font-weight:800}.brand small{display:block;font-size:8px;letter-spacing:.2em;color:#6c7582;margin-top:4px}.nav{display:flex;gap:48px;align-items:center}.nav a{text-decoration:none;font-weight:800;font-size:15px;padding:30px 0;position:relative}.nav a:first-child:after{content:"";height:2px;background:var(--red);position:absolute;bottom:18px;left:0;right:0}
-.hero{background:linear-gradient(105deg,#fff8f8 0%,#fff8f9 54%,#edf4ff 100%);overflow:hidden}.hero-inner{min-height:580px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:12px;padding-top:30px;padding-bottom:32px}.hero-copy{position:relative;z-index:1}.hero h1{font:800 clamp(48px,5.1vw,76px)/.99 Manrope,sans-serif;letter-spacing:-.065em;margin:0 0 22px;max-width:730px}.hero h1 span{color:var(--red)}.hero p{font-size:21px;line-height:1.45;color:#33404d;max-width:700px;margin:0 0 22px}.phone{display:inline-block;background:#fff;border:1px solid #f4dfe2;border-left:5px solid var(--red);border-radius:12px;padding:14px 22px;box-shadow:0 8px 24px #1b24300b;text-decoration:none}.phone small{display:block;color:#647080;font-size:12px;letter-spacing:.1em;font-weight:800}.phone strong{display:block;color:var(--red);font-size:31px;line-height:1.3;margin-top:3px}.trust{display:flex;gap:26px;margin-top:23px;font-size:13px;font-weight:800}.trust span:before{content:"✓";color:var(--red);margin-right:8px}.hero-art{display:flex;justify-content:center;align-items:center}.hero-art img{width:100%;max-width:700px;height:auto;object-fit:contain;filter:drop-shadow(0 18px 25px #26334312)}
-.topics{padding:36px 0 76px}.section-title{text-align:center;margin:0 0 24px}.section-title h2{font:800 42px Manrope,sans-serif;letter-spacing:-.05em;margin:0 0 4px}.section-title h2 span{color:var(--red)}.section-title p{color:#7a8492;margin:0;font-size:16px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{border:1px solid #e9edf2;border-radius:15px;padding:22px;background:white;box-shadow:0 5px 20px #15202b07;min-height:165px}.card .ico{font-size:27px;margin-bottom:10px}.card h3{font-size:17px;margin:0 0 8px}.card p{color:#687383;font-size:14px;line-height:1.55;margin:0 0 13px}.card a{font-size:13px;font-weight:800;color:var(--red);text-decoration:none}
-.more{background:#f8fafc;padding:70px 0}.more h2{font:800 36px Manrope,sans-serif;letter-spacing:-.04em;margin:0 0 10px}.more p{color:#657181;line-height:1.7;max-width:760px}.more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.more-item{background:#fff;border:1px solid var(--line);padding:22px;border-radius:14px}.more-item h3{margin:0 0 8px}.more-item p{margin:0}
-footer{background:#151b25;color:#fff;padding:35px 0 22px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid #39414c}.footer-links{display:flex;gap:24px;flex-wrap:wrap}.footer-links a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}.footer-bottom{display:flex;justify-content:space-between;gap:30px;padding-top:20px;color:#b6bec8;font-size:12px}.footer-bottom p{max-width:700px;text-align:right;line-height:1.5;margin:0}
-@media(max-width:900px){.wrap{width:min(100% - 36px,700px)}.nav{gap:18px}.hero-inner{grid-template-columns:1fr;gap:4px;padding-top:55px}.hero h1{font-size:clamp(45px,9vw,68px)}.hero p{font-size:18px}.hero-art img{max-width:570px}.cards{grid-template-columns:repeat(2,1fr)}.more-grid{grid-template-columns:1fr 1fr}.footer-row,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-bottom p{text-align:left}}
-@media(max-width:560px){header{height:auto;padding:15px 0}.nav{gap:13px}.nav a{font-size:12px;padding:10px 0}.nav a:first-child:after{bottom:2px}.brand{font-size:12px}.mark{width:36px;height:36px}.hero-inner{padding-top:42px}.hero h1{font-size:43px}.hero p{font-size:16px}.phone strong{font-size:25px}.trust{gap:10px;flex-wrap:wrap;font-size:11px}.section-title h2{font-size:30px}.cards,.more-grid{grid-template-columns:1fr}.topics{padding:34px 0 55px}}
-
-.assistance-banner{background:linear-gradient(105deg,#ffe9ed,#fff5f6);padding:24px 0}
-.assistance-inner{min-height:150px;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:55px}
-.assistance-art{display:flex;justify-content:center;align-items:center}
-.assistance-art img{display:block;width:min(100%,440px);height:auto;max-height:220px;object-fit:contain;mix-blend-mode:multiply}
-.assistance-copy h2{font:800 32px/1.15 Manrope,sans-serif;letter-spacing:-.04em;margin:0 0 3px}
-.assistance-copy h3{font-size:21px;margin:0 0 7px}
-.assistance-copy p{font-size:15px;line-height:1.45;color:#687383;margin:0}
-.step-guides{background:#f7f9fb;padding:58px 0 72px}
-.step-guides .section-title{margin-bottom:22px}
-.step-guides .section-title h2{font-size:42px}
-.step-guides .section-title h2 span{color:var(--red)}
-.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step-card{background:#fff;border:1px solid #e8ebf0;border-radius:16px;padding:24px;min-height:205px;box-shadow:0 3px 12px #16202a05}
-.step-card label{color:var(--red);font-size:12px;font-weight:800;letter-spacing:.13em}
-.step-card h3{font-size:19px;margin:8px 0 13px}
-.step-card ol{margin:0;padding-left:20px;color:#758091;font-size:14px;line-height:1.65}
-.step-card li{padding-left:3px}
-@media(max-width:900px){.assistance-inner{grid-template-columns:1fr;gap:10px;padding:18px 0}.assistance-art img{height:125px}.step-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.assistance-copy h2{font-size:25px}.assistance-copy h3{font-size:18px}.step-grid{grid-template-columns:1fr}.step-guides .section-title h2{font-size:30px}.step-card{min-height:0}}
-
-
-.more{background:#f7f9fb;padding:58px 0 72px}
-.more h2{font:800 36px/1.15 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 18px;color:#111923}
-.more> .wrap>p{font-size:16px;line-height:1.7;max-width:800px;margin:0 0 24px;color:#657181}
-.more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:0}
-.more-item{background:#fff;border:1px solid #e8ebf0;border-radius:16px;padding:24px;min-height:138px;box-shadow:0 3px 12px #16202a05}
-.more-item h3{font-size:19px;margin:0 0 10px;color:#111923}
-.more-item p{font-size:16px;line-height:1.65;color:#657181;margin:0}
-@media(max-width:900px){.more-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.more{padding:42px 0 52px}.more h2{font-size:30px}.more-grid{grid-template-columns:1fr}.more-item{min-height:0}}
-
-
-/* Footer layout matched to the supplied reference screenshot */
-footer{background:#101821;color:#e8edf3;padding:30px 0 0}
-.footer-main{display:grid;grid-template-columns:1.45fr .8fr 1fr;gap:46px;min-height:145px;padding-bottom:25px}
-.footer-brand-block strong{display:block;font:800 22px Manrope,sans-serif;margin-bottom:3px}
-.footer-brand-block>span{display:block;font-size:9px;font-weight:800;letter-spacing:.18em;color:#aeb9c5}
-.footer-brand-block p{max-width:370px;color:#aeb9c5;font-size:14px;line-height:1.5;margin:13px 0 0}
-.footer-quick{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
-.footer-quick strong,.footer-independent strong{font-size:13px;font-weight:800;margin-bottom:3px}
-.footer-quick a{color:#aeb9c5;text-decoration:none;font-size:13px;line-height:1.35}
-.footer-quick a:hover,.footer-legal a:hover{color:#fff;text-decoration:underline}
-.footer-independent{padding-top:17px;text-align:center}
-.footer-legal{border-top:1px solid #303a45}
-.footer-legal-row{min-height:47px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#aeb9c5;font-size:12px}
-.footer-legal-row a{color:#aeb9c5;text-decoration:underline}
-.footer-disclaimer{border-top:1px solid #303a45;text-align:center;padding:16px 0 18px;color:#aeb9c5;font-size:12px}
-.wayfinder-separate{border-top:1px solid #303a45;padding:18px 0 22px;text-align:center}
-.wayfinder-separate .eyebrow{display:block;color:#aeb9c5;font-size:7px;font-weight:800;letter-spacing:.16em;margin-bottom:7px}
-.wayfinder-separate a{display:inline-block;color:#fff;text-decoration:none;font-size:6px;font-weight:800;letter-spacing:.035em;border:1px solid #46515d;border-radius:6px;padding:5px 9px}
-.wayfinder-separate a:hover{background:#202c38}
-.wayfinder-separate p{color:#aeb9c5;font-size:11px;margin:8px 0 0}
-@media(max-width:900px){.footer-main{grid-template-columns:1fr 1fr;gap:28px}.footer-independent{text-align:left;padding-top:0}.footer-legal-row{align-items:flex-start;flex-direction:column;justify-content:center;padding:12px 0;gap:8px}}
-@media(max-width:560px){.footer-main{grid-template-columns:1fr;gap:22px}.footer-brand-block p{max-width:none}.footer-independent{text-align:left}.footer-disclaimer{text-align:left}.wayfinder-separate{text-align:left}.wayfinder-separate a{font-size:6px;padding:4px 8px}}
-
+:root{--ink:#171313;--muted:#6f6664;--red:#f15b43;--red2:#c9362c;--wine:#210907;--cream:#fffaf8;--line:#eee5e2;--card:#fff;--green:#159b67}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:#fff}a{color:inherit}.topline{background:#160706;color:#f7d9d3;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.3px}.mark{width:39px;height:39px;border-radius:11px;background:var(--red);color:white;display:grid;place-items:center;font-size:20px;font-weight:800}.brand small{display:block;color:#887c78;font-size:9px;letter-spacing:1.5px;margin-top:2px}.navlinks{display:flex;gap:28px;font-size:13px;font-weight:700}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--red2)}.hero{background:radial-gradient(ellipse at 75% 42%,#45110d 0%,#260907 38%,#160706 78%);color:white;overflow:hidden}.hero-inner{max-width:1180px;margin:auto;padding:88px 24px 82px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:34px;min-height:500px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ff9a86;font-weight:800}.hero h1{font-size:clamp(42px,5.4vw,68px);line-height:1.02;letter-spacing:-3px;margin:20px 0 18px}.hero h1 span{color:#ff735c}.hero p{font-size:17px;line-height:1.7;color:#e3d3d0;max-width:570px;margin:0 0 27px}.assistance{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#1d1514;padding:16px 19px;border-radius:9px;border-left:5px solid var(--red);box-shadow:0 14px 38px #0004}.assistance strong{display:block;font-size:11px;letter-spacing:1px;color:#766764}.assistance b{display:block;font-size:23px;margin-top:3px}.hero-note{font-size:11px;color:#d7beba;margin-top:16px}.hero-art{min-height:300px;display:grid;place-items:center;position:relative}.ticket-stack{width:min(100%,440px);height:290px;position:relative}.ticket{position:absolute;width:72%;height:160px;border-radius:18px;background:linear-gradient(135deg,#fff 0%,#f6e9e5 100%);color:#251413;padding:25px;box-shadow:0 25px 55px #0007;border:1px solid #fff8}.ticket.one{top:35px;left:4%;transform:rotate(-9deg)}.ticket.two{top:85px;right:0;transform:rotate(8deg);background:linear-gradient(135deg,#ff765d,#d83d32);color:white}.ticket small{font-size:10px;letter-spacing:1.5px;font-weight:800}.ticket strong{display:block;font-size:24px;margin-top:13px}.ticket .dots{border-top:2px dashed #d8c5c0;margin-top:18px}.ticket.two .dots{border-color:#ffffff99}.ticket .stub{font-size:10px;margin-top:8px;letter-spacing:1px}.spark{position:absolute;color:#ff8a74;font-size:38px}.spark.s1{top:3px;right:14%}.spark.s2{bottom:5px;left:4%;font-size:25px}.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px;color:#e8ceca;font-size:11px}.trust span:before{content:"✓";color:#ff806b;font-weight:800;margin-right:7px}.section{max-width:1180px;margin:auto;padding:76px 24px}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:28px}.kicker{font-size:10px;letter-spacing:2px;color:var(--red2);font-weight:800}.section h2{font-size:clamp(29px,3vw,40px);letter-spacing:-1.5px;margin:10px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.7;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.guide{border:1px solid var(--line);border-radius:15px;padding:23px;background:#fff;box-shadow:0 5px 18px #2b0b0808;transition:.2s}.guide:hover{transform:translateY(-3px);box-shadow:0 14px 30px #2b0b0812;border-color:#f2c4ba}.guide-icon{width:43px;height:43px;border-radius:12px;background:#fff0ed;color:var(--red2);display:grid;place-items:center;font-size:20px}.guide h3{font-size:17px;margin:17px 0 8px}.guide p{font-size:12px;line-height:1.65;color:var(--muted);min-height:40px}.guide a{display:inline-block;margin-top:8px;color:var(--red2);font-size:12px;font-weight:800;text-decoration:none}.guide a:hover{text-decoration:underline}.banner{background:#fff4f1;border:1px solid #f6d8d1;border-radius:17px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{font-size:25px;margin:0 0 8px}.banner p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}.banner a{background:var(--red2);color:white;text-decoration:none;padding:13px 19px;border-radius:8px;font-weight:800;font-size:12px;white-space:nowrap}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.how article{padding:22px;border-top:3px solid var(--red);background:#fffaf8;border-radius:0 0 12px 12px}.how b{font-size:13px}.how p{font-size:12px;color:var(--muted);line-height:1.7}.disclaimer{font-size:11px;color:#766b68;line-height:1.7;background:#faf7f6;border:1px solid var(--line);padding:17px;border-radius:10px;margin-top:25px}.footer{background:#140f0f;color:#eee;padding:42px 24px 22px}.footer-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}.footer p,.footer a{color:#bdb1ae;font-size:12px;line-height:1.8}.footer a{text-decoration:none}.footer a:hover{color:white}.footer h4{margin:0 0 12px;font-size:13px}.footline{max-width:1180px;margin:28px auto 0;border-top:1px solid #ffffff20;padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:#a99d99;font-size:11px}.mobile-menu{display:none}
+@media(max-width:760px){.nav{height:66px}.navlinks{display:none}.hero-inner{grid-template-columns:1fr;padding-top:60px;padding-bottom:55px}.hero-art{min-height:235px}.ticket-stack{transform:scale(.82)}.hero h1{letter-spacing:-2px}.section{padding:55px 20px}.section-head{display:block}.section-head p{margin-top:15px}.grid{grid-template-columns:1fr 1fr}.banner{display:block}.banner a{display:inline-block;margin-top:18px}.how{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}.footer-inner>div:first-child{grid-column:1/-1}.footline{display:block}.footline span{display:block;margin-top:8px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{font-size:43px}.assistance b{font-size:20px}.footer-inner{grid-template-columns:1fr}.footer-inner>div:first-child{grid-column:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap navrow">
-<a class="brand" href="#home"><span class="mark">G</span><span>Order Guide Desk<br>Order Guidance<small>INDEPENDENT GUIDE</small></span></a>
-<nav class="nav"><a href="#home">Home</a><a href="#topics">Help Topics</a><a href="#step-guides">Guides</a><a href="#contact">Contact</a></nav>
-</div></header>
+<div class="topline">Independent event ticket information · Guides &amp; resources</div>
+<header class="nav">
+<a class="brand" href="index.html"><span class="mark">E</span><span>EVENT TICKET GUIDE<small>INDEPENDENT INFORMATION</small></span></a>
+<nav class="navlinks"><a href="#guides">Ticket guides</a><a href="#how">How it works</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a></nav>
+</header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-inner">
-<div class="hero-copy">
-<h1>Need help<br>understanding <span>your</span><br><span>DoorDash order?</span></h1>
-<p>Need help understanding your DoorDash order? Browse free, independent guides that explain order details, delivery updates and common information shown in the app.</p>
-<a class="phone" href="tel:+19203457857"><small>INDEPENDENT CUSTOMER ASSISTANCE · FREE</small><strong>+1 (920) 345-7857</strong></a>
-<div class="trust"><span>Quick Assistance</span><span>Step-by-Step Guides</span><span>Helpful Resources</span></div>
+<section class="hero">
+<div class="hero-inner">
+<div>
+<div class="eyebrow">Plan your next live event</div>
+<h1>Need help with<br><span>SeatGeek tickets?</span></h1>
+<p>Explore independent SeatGeek-related information and practical guides for ticket access, transfers, payments, refunds and event changes.</p>
+<div class="assistance"><div><strong>INDEPENDENT INFORMATION ASSISTANCE</strong><b>+1 (920) 345-7857</b></div></div>
+<div class="hero-note">Independent SeatGeek information only. Not affiliated with or endorsed by SeatGeek.</div>
+<div class="trust"><span>Clear ticket information</span><span>Step-by-step guides</span><span>Independent resource</span></div>
 </div>
-<div class="hero-art"><img src="assets/delivery-illustration.jpg" alt="Illustration of a delivery courier, order phone and delivery route"></div>
-</div></section>
-<section class="topics wrap" id="topics"><div class="section-title"><h2>How Can We <span>Help You?</span></h2><p>Choose a topic below to get guides and support.</p></div>
-<div class="cards">
-<article class="card"><div class="ico">🛍️</div><h3>Missing or Incorrect Order</h3><p>Understand what to review when an item is missing or incorrect.</p><a href="guide-detail.html?topic=missing-order">View Guide →</a></article>
-<article class="card"><div class="ico">🚚</div><h3>Order Not Delivered</h3><p>Review order status and common next steps for a delivery that has not arrived.</p><a href="guide-detail.html?topic=not-delivered">View Guide →</a></article>
-<article class="card"><div class="ico">◷</div><h3>Late Delivery</h3><p>Understand delivery estimates and where to check for updates.</p><a href="guide-detail.html?topic=late-delivery">View Guide →</a></article>
-<article class="card"><div class="ico">💸</div><h3>Refund Request</h3><p>Learn where refund status and request options may appear.</p><a href="guide-detail.html?topic=refund">View Guide →</a></article>
-<article class="card"><div class="ico">💳</div><h3>Payment & Charges</h3><p>Review receipts, totals and payment information.</p><a href="guide-detail.html?topic=payment">View Guide →</a></article>
-<article class="card"><div class="ico">🎟️</div><h3>Promo Codes & Credits</h3><p>Understand common promotion and credit terms.</p><a href="guide-detail.html?topic=promo">View Guide →</a></article>
-<article class="card"><div class="ico">👤</div><h3>Account Access</h3><p>Review sign-in and account safety information.</p><a href="guide-detail.html?topic=account">View Guide →</a></article>
-<article class="card"><div class="ico">📱</div><h3>App Issues</h3><p>Find general troubleshooting steps for common app problems.</p><a href="guide-detail.html?topic=app">View Guide →</a></article>
-</div></section>
-
-<section class="assistance-banner" id="order-assistance">
-  <div class="assistance-inner wrap">
-    <div class="assistance-art">
-      <img src="assets/order-assistance-illustration.jpg" alt="Food order shown on a phone with delivery items">
-    </div>
-    <div class="assistance-copy">
-      <h2>Need order-specific assistance?</h2>
-      <h3>Independent information resource</h3>
-      <p>This website provides general information only; it cannot access orders, issue refunds or provide DoorDash customer service.</p>
-    </div>
-  </div>
+<div class="hero-art" aria-label="Illustration of event tickets">
+<div class="ticket-stack"><span class="spark s1">✦</span><span class="spark s2">✧</span>
+<div class="ticket one"><small>LIVE EVENT · ADMISSION</small><strong>YOUR NEXT<br>GREAT NIGHT</strong><div class="dots"></div><div class="stub">TICKET INFORMATION GUIDE</div></div>
+<div class="ticket two"><small>EVENT TICKET GUIDE</small><strong>BE THERE.<br>ENJOY MORE.</strong><div class="dots"></div><div class="stub">INDEPENDENT RESOURCE</div></div>
+</div>
+</div>
+</div>
 </section>
-<section class="step-guides" id="step-guides">
-  <div class="wrap">
-    <div class="section-title">
-      <h2>Helpful <span>Step-by-Step Guides</span></h2>
-      <p>General information for common delivery issues.</p>
-    </div>
-    <div class="step-grid">
-      <article class="step-card"><label>GUIDE 01</label><h3>Missing or incorrect order</h3><ol><li>Open the official app and select your order.</li><li>Choose the order-help or report-a-problem option.</li><li>Select the issue and describe it accurately.</li><li>Follow the resolution options shown.</li></ol></article>
-      <article class="step-card"><label>GUIDE 02</label><h3>Order not delivered</h3><ol><li>Check the delivery photo and drop-off notes.</li><li>Look around your designated drop-off area.</li><li>Confirm the address in your order details.</li><li>Report the issue through official order help.</li></ol></article>
-      <article class="step-card"><label>GUIDE 03</label><h3>Late delivery</h3><ol><li>Check the latest arrival estimate in the app.</li><li>Review delivery updates or messages.</li><li>Open order help if the delay is substantial.</li><li>Use official support for order-specific help.</li></ol></article>
-      <article class="step-card"><label>GUIDE 04</label><h3>Refund request</h3><ol><li>Find your order and any refund confirmation.</li><li>Check the original payment method.</li><li>Review the platform's processing timeline.</li><li>Contact official support for an update.</li></ol></article>
-      <article class="step-card"><label>GUIDE 05</label><h3>Payments and charges</h3><ol><li>Compare the transaction with your receipt.</li><li>Check whether it may be a pending authorization.</li><li>Never share passwords or one-time codes.</li><li>For unfamiliar charges, contact your bank and the platform.</li></ol></article>
-      <article class="step-card"><label>GUIDE 06</label><h3>Promo codes and credits</h3><ol><li>Check the code's expiry and eligibility terms.</li><li>Confirm the order meets any minimum requirement.</li><li>Enter the code before checkout.</li><li>Ask official support about eligible codes that fail.</li></ol></article>
-      <article class="step-card"><label>GUIDE 07</label><h3>DashPass membership</h3><ol><li>Open membership settings in the official app.</li><li>Review your plan, renewal date and charges.</li><li>Use the displayed cancellation process if needed.</li><li>Save confirmation for your records.</li></ol></article>
-      <article class="step-card"><label>GUIDE 08</label><h3>Cancel an order</h3><ol><li>Open the active order promptly.</li><li>Check whether a cancellation option is available.</li><li>Review any fee or refund notice before confirming.</li><li>Use official help if you need assistance.</li></ol></article>
-      <article class="step-card"><label>GUIDE 09</label><h3>Account access</h3><ol><li>Use the official account recovery process.</li><li>Reset your password through the platform.</li><li>Secure the email linked to your profile.</li><li>Report suspicious activity through official channels.</li></ol></article>
-      <article class="step-card"><label>GUIDE 10</label><h3>App issues</h3><ol><li>Check your connection and app updates.</li><li>Close and reopen the app.</li><li>Write down any error message.</li><li>Contact official support if the issue continues.</li></ol></article>
-      <article class="step-card"><label>GUIDE 11</label><h3>Delivery details</h3><ol><li>Review the address and delivery notes.</li><li>Use in-app contact options where available.</li><li>Do not post access codes publicly.</li><li>Follow the app's options for active orders.</li></ol></article>
-      <article class="step-card"><label>GUIDE 12</label><h3>Restaurant issues</h3><ol><li>Keep the receipt and packaging where practical.</li><li>Take photos if the platform requests them.</li><li>Report the issue against the correct order.</li><li>Follow the resolution options from official support.</li></ol></article>
-    </div>
-  </div>
+<section class="section" id="guides">
+<div class="section-head"><div><div class="kicker">TICKET INFORMATION</div><h2>What do you need help understanding?</h2></div><p>Choose a topic to read a practical guide. For order-specific issues, use the marketplace or event organizer's official support channels.</p></div>
+<div class="grid">
+<article class="guide"><div class="guide-icon">▣</div><h3>Tickets not received</h3><p>Understand order confirmations, delivery windows and ticket transfers.</p><a href="guide.html?topic=missing">View guide →</a></article>
+<article class="guide"><div class="guide-icon">▤</div><h3>Tickets not showing</h3><p>Check account access, app sign-in and mobile ticket display steps.</p><a href="guide.html?topic=display">View guide →</a></article>
+<article class="guide"><div class="guide-icon">⇄</div><h3>Ticket transfers</h3><p>Learn about transfer invitations, recipient details and acceptance.</p><a href="guide.html?topic=transfer">View guide →</a></article>
+<article class="guide"><div class="guide-icon">$</div><h3>Payments &amp; charges</h3><p>Review receipts, pending transactions and billing questions.</p><a href="guide.html?topic=payment">View guide →</a></article>
+<article class="guide"><div class="guide-icon">↺</div><h3>Refunds &amp; cancellations</h3><p>Understand event cancellation notices and marketplace refund policies.</p><a href="guide.html?topic=refund">View guide →</a></article>
+<article class="guide"><div class="guide-icon">⌖</div><h3>Wrong seats or details</h3><p>Know what to compare on your order confirmation and event listing.</p><a href="guide.html?topic=seats">View guide →</a></article>
+<article class="guide"><div class="guide-icon">◷</div><h3>Event date or time changed</h3><p>Find out what to check when an event is postponed or rescheduled.</p><a href="guide.html?topic=date">View guide →</a></article>
+<article class="guide"><div class="guide-icon">▱</div><h3>Ticket won't scan</h3><p>Review screen brightness, ticket validity and venue entry instructions.</p><a href="guide.html?topic=scan">View guide →</a></article>
+<article class="guide"><div class="guide-icon">?</div><h3>Order status &amp; account</h3><p>Find order details, account settings and safe recovery steps.</p><a href="guide.html?topic=account">View guide →</a></article>
+</div>
 </section>
-
-
+<section class="section" id="how">
+<div class="banner"><div><div class="kicker">INDEPENDENT GUIDANCE</div><h2>Start with the right information.</h2><p>Read a topic guide, gather your order details and contact the ticket provider directly for account-specific assistance.</p></div><a href="#guides">Browse ticket guides</a></div>
+<div style="height:48px"></div>
+<div class="section-head"><div><div class="kicker">HOW IT WORKS</div><h2>Simple steps to get oriented</h2></div></div>
+<div class="how"><article><b>01 · Choose your topic</b><p>Select the guide that best matches your ticket or order question.</p></article><article><b>02 · Review your details</b><p>Keep your confirmation email, order number and event information available. Never share passwords or one-time codes.</p></article><article><b>03 · Contact the provider</b><p>Use the official marketplace or venue support route for changes, refunds, transfers or account-specific help.</p></article></div>
+<div class="disclaimer"><strong>Important:</strong> Event Ticket Guide provides independent information about common SeatGeek-related ticket questions. It is not affiliated with, endorsed by, or an official representative of SeatGeek, Ticketmaster, StubHub, or any event organizer. We cannot access marketplace accounts, view orders, issue tickets, process payments, change reservations or approve refunds. The phone number above is for independent information assistance only.</div>
+</section>
 </main>
-<footer id="contact">
-  <div class="wrap footer-main">
-    <div class="footer-brand-block">
-      <strong>Food Delivery Guides</strong>
-      <span>INDEPENDENT GUIDE</span>
-      <p>Easy-to-follow information for common food-delivery questions, orders, payments, memberships and account access.</p>
-    </div>
-    <div class="footer-quick">
-      <strong>Quick Links</strong>
-      <a href="#home">Home</a>
-      <a href="#topics">Help Topics</a>
-      <a href="#step-guides">Guides</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="footer-independent"><strong>Independent information resource</strong></div>
-  </div>
-  <div class="footer-legal">
-    <div class="wrap footer-legal-row">
-      <span>© 2026 DoorDash Help Guide. All Rights Reserved.</span>
-      <a href="privacy-policy.html">Privacy Policy</a>
-    </div>
-    <div class="wrap footer-disclaimer">Independent informational resource. Not affiliated with DoorDash.</div>
-    <div class="wrap wayfinder-separate"><a href="wayfinder-travel-guides/index.html">WAYFINDER TRAVEL GUIDES ↗</a></div>
-  </div>
-</footer>
+<footer class="footer"><div class="footer-inner"><div><a class="brand" href="index.html" style="color:white"><span class="mark">E</span><span>EVENT TICKET GUIDE<small style="color:#bdb1ae">INDEPENDENT INFORMATION</small></span></a><p>Independent information for common SeatGeek-related ticket questions, order access, transfers, payments and event changes.</p></div><div><h4>Quick links</h4><p><a href="index.html">Home</a><br><a href="#guides">Ticket guides</a><br><a href="#how">How it works</a><br><a href="contact.html">Contact</a></p></div><div><h4>Information</h4><p><a href="privacy-policy.html">Privacy policy</a><br><a href="contact.html">Independent assistance</a></p><p>Independent information resource.</p></div></div><div class="footline"><span>© 2026 Event Ticket Guide. All rights reserved.</span><span>Not affiliated with any ticket marketplace or event organizer.</span></div></footer>
 </body></html>

@@ -1,9 +1,16 @@
-Independent food-delivery information website
+EVENT TICKET GUIDE — WEBSITE PACKAGE
 
-Upload the HTML files together in the same hosting directory. The homepage is index.html.
+This is an independent event-ticket information website. It is not affiliated with or endorsed by SeatGeek, Ticketmaster, StubHub, AXS, or any event organizer.
 
-This website provides general educational information only. It is not operated by or affiliated with DoorDash, cannot access customer accounts or orders, cannot process refunds, and does not provide DoorDash customer service. For order-specific assistance, visitors should use DoorDash's official app or help website.
+Files:
+- index.html: Homepage and guide directory
+- guide.html: Individual topic guide pages, selected by query string
+- contact.html: Independent information assistance details
+- privacy-policy.html: Privacy policy template
+- style.css: Shared placeholder stylesheet
 
-The original homepage's separate Uber Eats guides link has been preserved. The Uber Eats folder itself was not included in the files supplied for this edit; keep your existing uber-eats folder and its contents in the same directory so that link continues to work.
-
-Before publishing, verify that all business/contact details and all claims accurately describe the real website operator.
+Before publishing:
+1. Confirm that the phone number shown belongs to you and that you can provide the described independent informational assistance.
+2. Review the privacy policy against your actual data practices.
+3. Upload the contents of this folder to your web host.
+4. Do not use third-party logos or claim to be an official ticket marketplace support channel.
