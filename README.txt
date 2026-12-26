@@ -1,8 +1,10 @@
-DoorDash Help Guide website with dedicated topic pages.
+UPLOAD NOTES
+Upload all files and the assets folder together into the same hosting directory.
+The footer preserves the separate Uber Eats link to uber-eats/index.html. Keep your existing uber-eats folder alongside these files.
 
-Open index.html to preview the home page. Each help-topic card opens a separate HTML page with step-by-step guidance and the clickable site assistance number +1 (920) 345-7857.
-
-This is an independent informational resource and is not affiliated with or endorsed by DoorDash. Upload all HTML files together to the same hosting directory so the topic links continue to work.
-
-
-A separate Uber Eats independent guide is included in the uber-eats/ folder. The new Uber Eats option appears near the bottom of index.html and links to uber-eats/index.html. Keep the uber-eats folder and all its contents together when uploading.
+BEFORE PUBLISHING:
+- Fill in genuine operator identity and contact details in About, Contact, Privacy and Terms pages.
+- The number +1 (920) 345-7857 is displayed prominently as independent website-navigation/customer assistance. Keep this description only if it accurately reflects the service you really provide and you control the number.
+- Do not represent the number as DoorDash support or imply that it can access customer orders, accounts, or refunds.
+- Check your ads, keywords, billing and advertiser verification against the actual service.
+- A website redesign cannot guarantee Google Ads approval or reinstatement.
