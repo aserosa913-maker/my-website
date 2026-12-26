@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Search independent travel guides, checklists and third-party booking options.">
+<title>Travel Guide Search | Wayfinder Travel Guides</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">INDEPENDENT TRAVEL RESOURCE <span>•</span> GUIDES & BOOKING LINKS</div>
+<header class="header wrap">
+ <a class="brand" href="index.html"><span class="brand-icon">W</span><span>WAYFINDER<small>TRAVEL GUIDES</small></span></a>
+ <button class="menu" aria-label="Toggle menu">☰</button>
+ <nav id="nav"><a href="index.html#booking">Book travel</a><a href="index.html#guides">Travel guides</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQs</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+</header>
+<main class="search-results-page">
+ <section class="results-hero"><div class="wrap">
+  <div class="eyebrow">TRAVEL HELP SEARCH</div>
+  <h1>Here’s what we found <em>for you.</em></h1>
+  <p>Browse relevant independent guides and checklists, then explore third-party providers where appropriate.</p>
+  <form class="guide-search-form results-search-form" action="guide-results.html" method="get">
+   <input id="resultsSearch" name="q" class="guide-search" type="search" placeholder="Search travel topics…" required>
+   <button type="submit" class="guide-search-button">Search again →</button>
+  </form>
+  <p class="search-hint" id="queryLabel" aria-live="polite"></p>
+ </div></section>
+ <section class="section"><div class="wrap">
+  <div class="results-heading"><div><div class="eyebrow">MATCHING INFORMATION</div><h2>Guides and <em>checklists</em></h2></div><a class="back-link" href="index.html#guides">← Back to all guides</a></div>
+  <div id="searchResults" class="results-list" aria-live="polite"></div>
+  <div class="results-booking"><div><div class="eyebrow">BOOKING OPTIONS</div><h2>Compare independent <em>providers.</em></h2><p>These are third-party websites. Check their terms and complete any reservation directly with the provider.</p></div><div id="providerOptions" class="results-provider-grid"></div></div>
+ </div></section>
+</main>
+<footer><div class="wrap footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-icon">W</span><span>WAYFINDER<small>TRAVEL GUIDES</small></span></a><div class="footer-links"><a href="index.html#booking">Booking options</a><a href="index.html#guides">Guides</a><a href="index.html#faq">FAQs</a><a href="privacy-policy.html">Privacy Policy</a></div></div><div class="wrap footer-bottom"><span>© 2026 Wayfinder Travel Guides. All rights reserved.</span><p>Independent travel information website. Not affiliated with any airline, hotel, car rental company or booking platform. Third-party names and links are provided for convenience only. Bookings and payments take place on the respective provider websites.</p></div></footer>
+<script src="script.js"></script>
+</body></html>

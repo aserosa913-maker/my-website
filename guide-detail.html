@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel? | Order Guide Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#f51f31;--ink:#111923;--muted:#647080;--line:#e7ebf0;--bg:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);padding:17px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.15}
+.mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font-size:21px}
+.brand small{display:block;font-size:8px;letter-spacing:.18em;color:#697483;margin-top:4px}
+.nav a.back{font-size:14px;font-weight:800;color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(110deg,#fff0f2,#eef4ff);padding:54px 0 48px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--red);margin-bottom:12px}
+h1{font:800 clamp(36px,5vw,58px)/1.08 Manrope,sans-serif;letter-spacing:-.05em;margin:0 0 14px}
+.lead{font-size:18px;line-height:1.65;color:#586575;max-width:800px;margin:0}
+.content{padding:38px 0 70px;display:block}
+.guide-panel{width:100%}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 4px 16px #16202a06}
+.panel h2{font:800 23px Manrope,sans-serif;letter-spacing:-.03em;margin:0 0 18px}
+.steps{padding-left:23px;margin:0;color:#566373;line-height:1.75}
+.steps li{padding:0 0 10px 4px}
+.side h2{font-size:20px}
+.side p{font-size:14px;line-height:1.6;color:#657181}
+.checklist{list-style:none;padding:0;margin:14px 0 0}
+.checklist li{padding:9px 0;border-bottom:1px solid #edf0f3;color:#566373;font-size:14px}
+.checklist li:before{content:"✓";color:#16a085;font-weight:800;margin-right:10px}
+.options{margin-top:22px}
+.option{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:11px;text-decoration:none;margin-top:10px;color:var(--ink);font-weight:800}
+.option span{display:block;color:#788391;font-size:12px;font-weight:500;margin-top:3px}
+.option.primary{background:var(--red);border-color:var(--red);color:#fff}
+.option.primary span{color:#ffe5e8}
+.notice{font-size:13px;line-height:1.55;color:#6d7784;background:#fff7f7;border-left:3px solid var(--red);padding:13px 15px;border-radius:6px;margin-top:20px}
+footer{background:#101821;color:#aeb9c5;padding:23px 0;font-size:12px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#fff;text-decoration:none}
+@media(max-width:800px){.hero{padding:40px 0}.wrap{width:calc(100% - 34px)}}
+
+.content{padding:38px 0 70px;display:block;max-width:1224px}
+.guide-panel{width:100%}.panel{background:#fff;border:1px solid #e7ebf0;border-radius:16px;padding:26px;box-shadow:0 4px 16px #16202a06}
+.panel h2{font:800 23px Manrope,sans-serif;letter-spacing:-.03em;margin:0 0 18px}
+.steps{padding-left:24px;margin:0;color:#566373;line-height:1.8}
+.steps li{padding:0 0 13px 4px;font-size:17px}
+.options-panel p{font-size:14px;line-height:1.6;color:#657181;margin:0 0 15px}
+.option{display:block;padding:14px 16px;border:1px solid #e7ebf0;border-radius:11px;text-decoration:none;margin-top:10px;color:#111923;font-weight:800}
+.option span{display:block;color:#788391;font-size:12px;font-weight:500;margin-top:4px;line-height:1.45}
+.option.primary{background:#f51f31;border-color:#f51f31;color:#fff}
+.option.primary span{color:#ffe5e8}
+@media(max-width:800px){.content{grid-template-columns:1fr}.hero{padding:40px 0}.wrap{width:calc(100% - 34px)}}
+
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">G</span><span>Order Guide Desk<br>Order Guidance<small>INDEPENDENT GUIDE</small></span></a><a class="back" href="index.html#topics">← All help topics</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">INDEPENDENT STEP-BY-STEP GUIDE</div><h1 id="title">Loading guide…</h1><p class="lead" id="intro"></p></div></section>
+<main class="wrap content">
+<section class="panel guide-panel">
+  <h2>Step-by-step guide</h2>
+  <ol class="steps" id="steps"></ol>
+</section>
+</main>
+<footer><div class="wrap"><span>Order Guide Desk · Independent information resource</span><a href="index.html">Back to homepage</a></div></footer>
+<script>
+const guides = {
+"missing-order":{title:"Missing or Incorrect Order",intro:"Use this checklist when an item is missing, incorrect or different from what you expected.",steps:["Open the official DoorDash app and choose the relevant order from your order history.","Compare the delivered items with the receipt and the item list in the order details.","Choose the order-help or report-a-problem option and select the issue that best matches what happened.","Describe the missing or incorrect item clearly. Add photos if the official app asks for them.","Review the resolution options displayed and keep a record of any confirmation or case details."],prepare:"Have the order details and a clear description of the issue ready. Keep the packaging and receipt until the issue is resolved.",list:["Order date and restaurant name","Name of the missing or incorrect item","Receipt and order details","Photos, if requested by the official platform"]},
+"not-delivered":{title:"Order Not Delivered",intro:"If the order is marked delivered but you cannot find it, check these details before reporting the issue.",steps:["Open the order in the official app and review its latest status.","Check the delivery photo, drop-off instructions and any message from the delivery person.","Look around the designated drop-off area, building entrance, reception or other safe nearby location.","Confirm the delivery address shown in the order details is correct.","If the order is still missing, report it using the official order-help options and follow the instructions shown."],prepare:"Keep the order number or order details available. Do not share entry codes or private access instructions publicly.",list:["Order date and restaurant","Delivery status and timestamp","Delivery photo or drop-off note","Correct delivery address"]},
+"late-delivery":{title:"Late Delivery",intro:"Understand the latest estimate and check for updates when an order is taking longer than expected.",steps:["Open the active order and check the latest estimated arrival time.","Review the order timeline for preparation, pickup and delivery updates.","Check whether the restaurant or delivery person has sent an in-app message.","If the estimate has passed significantly, use the official order-help options to review available assistance.","Keep checking the order status for updates; avoid placing a duplicate order unless you intend to."],prepare:"Have the active order open and note the latest estimate and status shown in the app.",list:["Order details","Original and current arrival estimate","Recent app notifications or messages","Any relevant delivery status updates"]},
+"refund":{title:"Refund Request",intro:"Learn how to locate a refund option and keep track of a refund request through official channels.",steps:["Open your order history and select the order related to the issue.","Choose the order-help or report-a-problem option if it is available.","Select the reason that accurately describes the issue and provide the requested details.","Review the resolution offered before submitting the request.","Check the refund status and the original payment method for updates. Processing times can vary by payment provider."],prepare:"Keep your receipt and any confirmation messages. Never provide your full card number, password or one-time passcode in a message.",list:["Order receipt and date","Reason for the refund request","Any refund confirmation or reference","Original payment method (do not share full card details)"]},
+"payment":{title:"Payment & Charges",intro:"Review a receipt, understand a pending authorization and identify the right place to ask about an unfamiliar charge.",steps:["Open the order receipt and compare the total with the transaction shown by your bank or payment provider.","Review the item subtotal, fees, taxes, tip and any credits or discounts listed.","Check whether the transaction is pending or posted; pending authorizations may change when finalized.","If a charge appears unfamiliar or incorrect, use official DoorDash help and contact your bank when appropriate.","Do not share passwords, full card numbers or verification codes with anyone."],prepare:"Compare the receipt with the transaction details from your bank. Keep sensitive payment information private.",list:["Order receipt","Transaction date and amount","Payment method type","Bank transaction status"]},
+"promo":{title:"Promo Codes & Credits",intro:"Check common reasons a promotion or credit may not apply at checkout.",steps:["Review the promotion's expiry date and eligibility terms.","Check whether the offer applies to the selected store, items, account or delivery method.","Confirm that any minimum order amount is met before taxes, fees or other excluded amounts if the terms specify this.","Enter or select the promotion before placing the order and review the updated total.","If an eligible offer still does not apply, use official help and provide the offer details."],prepare:"Keep the offer terms visible so you can compare the requirements with your order.",list:["Promo code or offer name","Expiry date and terms","Eligible store or item requirements","Order subtotal before placing the order"]},
+"account":{title:"Account Access",intro:"Follow safe account-recovery steps if you cannot sign in or notice suspicious activity.",steps:["Use the official DoorDash sign-in page or app and select the account recovery option if needed.","Follow the password-reset instructions sent through the contact method already linked to your account.","Use a unique password and secure the email account associated with your profile.","Review account activity and report suspicious changes through official support channels.","Never share a one-time passcode, password or recovery link with anyone who contacts you unexpectedly."],prepare:"Use a device and email account you trust. Do not send login credentials to anyone offering unofficial assistance.",list:["Email or phone number associated with the account","Approximate time access was lost","Any error message shown","Details of suspicious account activity, if applicable"]},
+"app":{title:"App Issues",intro:"Try these basic checks when the app is slow, not loading or displaying an error.",steps:["Check that your device has a working internet connection.","Update the app through your device's official app store if an update is available.","Close and reopen the app, then try the action again.","Restart your device if the problem continues and note any error message displayed.","If the issue remains, use the official help options and include the device type and steps that led to the error."],prepare:"Write down what you were doing when the issue occurred. Avoid sharing passwords or verification codes.",list:["Device model and operating system","App version, if known","Exact error message","Steps already tried"]}
+};
+const key = new URLSearchParams(location.search).get("topic") || "missing-order";
+const data = guides[key] || guides["missing-order"];
+document.title = data.title + " | Order Guide Desk";
+document.getElementById("title").textContent = data.title;
+document.getElementById("intro").textContent = data.intro;
+const stepsList = document.getElementById("steps");
+data.steps.forEach((step) => {
+  const item = document.createElement("li");
+  item.textContent = step;
+  stepsList.appendChild(item);
+});
+</script>
+</body></html>
