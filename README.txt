@@ -1,10 +1,9 @@
-UPLOAD NOTES
-Upload all files and the assets folder together into the same hosting directory.
-The footer preserves the separate Uber Eats link to uber-eats/index.html. Keep your existing uber-eats folder alongside these files.
+Independent food-delivery information website
 
-BEFORE PUBLISHING:
-- Fill in genuine operator identity and contact details in About, Contact, Privacy and Terms pages.
-- The number +1 (920) 345-7857 is displayed prominently as independent website-navigation/customer assistance. Keep this description only if it accurately reflects the service you really provide and you control the number.
-- Do not represent the number as DoorDash support or imply that it can access customer orders, accounts, or refunds.
-- Check your ads, keywords, billing and advertiser verification against the actual service.
-- A website redesign cannot guarantee Google Ads approval or reinstatement.
+Upload the HTML files together in the same hosting directory. The homepage is index.html.
+
+This website provides general educational information only. It is not operated by or affiliated with DoorDash, cannot access customer accounts or orders, cannot process refunds, and does not provide DoorDash customer service. For order-specific assistance, visitors should use DoorDash's official app or help website.
+
+The original homepage's separate Uber Eats guides link has been preserved. The Uber Eats folder itself was not included in the files supplied for this edit; keep your existing uber-eats folder and its contents in the same directory so that link continues to work.
+
+Before publishing, verify that all business/contact details and all claims accurately describe the real website operator.
