@@ -1,16 +1,16 @@
 EVENT TICKET GUIDE — WEBSITE PACKAGE
 
-This is an independent event-ticket information website. It is not affiliated with or endorsed by SeatGeek, Ticketmaster, StubHub, AXS, or any event organizer.
+Independent informational website operated by Nelly Adam. Not affiliated with, endorsed by, sponsored by, or operated by SeatGeek, Ticketmaster, StubHub, any venue, or event organizer.
 
-Files:
-- index.html: Homepage and guide directory
-- guide.html: Individual topic guide pages, selected by query string
-- contact.html: Independent information assistance details
-- privacy-policy.html: Privacy policy template
-- style.css: Shared placeholder stylesheet
+Files: index.html, guide.html, contact.html, privacy-policy.html, style.css.
 
-Before publishing:
-1. Confirm that the phone number shown belongs to you and that you can provide the described independent informational assistance.
-2. Review the privacy policy against your actual data practices.
-3. Upload the contents of this folder to your web host.
-4. Do not use third-party logos or claim to be an official ticket marketplace support channel.
+BEFORE PUBLISHING / GOOGLE ADS APPEAL:
+1. Confirm the operator name, address, and phone number are accurate and that you are authorized to use them.
+2. Add a real support email address that you own and actively monitor. The website currently states that no support email has been supplied.
+3. Confirm the phone number works and provides only the independent informational assistance described.
+4. Confirm your hosting provider, Google Fonts use, and any analytics, advertising, cookies, or tracking tools. Update the Privacy Policy if you add tools or if your actual practices differ.
+5. Use your genuine business identity consistently in the website, Google Ads account, payments profile, and verification documents.
+6. Do not use SeatGeek logos or wording that implies official affiliation or access to customer orders.
+7. Review every page on desktop and mobile after uploading.
+
+This website update improves transparency but does not guarantee Google Ads approval.
