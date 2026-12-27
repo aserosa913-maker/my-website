@@ -35,3 +35,7 @@
 .offer-price { color:#0b3f9e; font-size:1.65rem; line-height:1.15; font-weight:850; letter-spacing:-.04em; }
 .offer-label { display:inline-block; background:#e7efff; color:#0643a8; border-radius:999px; padding:4px 9px; font-size:.68rem; font-weight:800; letter-spacing:.06em; }
 .reference-caption { display:block; color:#64748b; font-size:.68rem; font-weight:600; margin-top:3px; }
+
+.retailer-disclosure{margin:0 0 22px;padding:14px 18px;border:1px solid #dce3ee;border-radius:12px;background:#f7f9fc;color:#344054;font-size:13px;line-height:1.6}
+
+.customer-privacy-note{margin:24px 0 0;padding:14px 18px;border-top:1px solid #dce3ee;color:#536176;font-size:13px;line-height:1.65}.customer-privacy-note a{color:#174ea6;text-decoration:underline;font-weight:700}
