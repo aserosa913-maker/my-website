@@ -39,3 +39,6 @@
 .retailer-disclosure{margin:0 0 22px;padding:14px 18px;border:1px solid #dce3ee;border-radius:12px;background:#f7f9fc;color:#344054;font-size:13px;line-height:1.6}
 
 .customer-privacy-note{margin:24px 0 0;padding:14px 18px;border-top:1px solid #dce3ee;color:#536176;font-size:13px;line-height:1.65}.customer-privacy-note a{color:#174ea6;text-decoration:underline;font-weight:700}
+
+/* Clear fulfilment and quote presentation */
+.plain ol{padding-left:22px;line-height:1.8;color:#596273;font-size:14px}.plain li{margin:8px 0}.price-under-image .quote-price{font-size:20px;color:#1428a0}.price-under-image .quote-price small{font-size:10px}
